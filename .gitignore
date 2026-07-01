@@ -1,0 +1,24 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Firebase Credentials
+firebase_key.json
+
+# Environment Variables
+.env
+
+# Database
+instance/
+*.db
+
+# Generated Images
+static/sos_images/
+
+# IDE
+.vscode/
+.idea/
